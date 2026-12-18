@@ -8,7 +8,7 @@
 static const int spiClk = 1000000; // 1 MHz
 SPIClass *vspi = NULL;
 
-char auth[] = "i5PiuQ-9teGVm_6S3JJf1ldqlzmdq6aI";
+char auth[] = "YOUR_BLYNK_TOKEN";
 
 
 unsigned long startTime = 0;
