@@ -13,8 +13,8 @@ SPIClass *vspi = NULL;
 
 // ---------------------------------------------------
 
-const char *ssid = "Buffalo-G-4100";
-const char *password = "fj6gr4nhndxrv";
+const char *ssid = "YOUR_SSID";
+const char *password = "YOUR_PASSWORD";
 // WebServer server(80);
 WiFiServer server(80);
 
